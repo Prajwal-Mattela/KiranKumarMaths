@@ -1,0 +1,21 @@
+{
+  "name": "Kiran Kumar Mathematics",
+  "short_name": "KiranMaths",
+  "description": "Personalized mathematics tutoring for Grades 6–12. Build confidence, master concepts, and achieve exam excellence.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0A0F1E"
+}
