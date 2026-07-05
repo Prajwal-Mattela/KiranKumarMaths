@@ -1,6 +1,6 @@
 export const CONTACT = {
-  phone: import.meta.env.VITE_PHONE_NUMBER || '+91 9100684545',
-  whatsapp: import.meta.env.VITE_WHATSAPP_NUMBER || '919100684545',
+  phone: import.meta.env.VITE_PHONE_NUMBER || '+91 7799888099',
+  whatsapp: import.meta.env.VITE_WHATSAPP_NUMBER || '917799888099',
   apiUrl: import.meta.env.VITE_API_URL || 'http://localhost:3001',
   get phoneHref() {
     const cleaned = this.phone.replace(/[\s\-\(\)]/g, '')

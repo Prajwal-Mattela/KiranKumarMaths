@@ -9,7 +9,7 @@ export const siteConfig = {
     facebook: "https://facebook.com/kirankumarmaths",
   },
   business: {
-    telephone: "+91-9876543210", // Placeholder
+    telephone: "+91-7799888099",
     email: "contact@kirankumarmaths.com",
     address: {
       streetAddress: "Jubilee Hills",
